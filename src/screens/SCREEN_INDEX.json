@@ -1,0 +1,38 @@
+[
+  {
+    "screenId": "47c46f20bc584368bc49269271517d91",
+    "title": "Ayarlar",
+    "componentName": "Ayarlar",
+    "file": "src/screens/Ayarlar.tsx",
+    "buttons": 6,
+    "inputs": 3,
+    "links": 0
+  },
+  {
+    "screenId": "75ba9692d33e4038b594ad415ce5ae91",
+    "title": "Ana Egzersiz Ekranı",
+    "componentName": "AnaEgzersizEkrani",
+    "file": "src/screens/AnaEgzersizEkrani.tsx",
+    "buttons": 12,
+    "inputs": 0,
+    "links": 6
+  },
+  {
+    "screenId": "19b118d2ff5a443e8b370fe31892e4e3",
+    "title": "Yükleme Ekranı",
+    "componentName": "YuklemeEkrani",
+    "file": "src/screens/YuklemeEkrani.tsx",
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0
+  },
+  {
+    "screenId": "7201a2589ca54e24af0237b4617e645c",
+    "title": "Seans Tamamlandı",
+    "componentName": "SeansTamamlandi",
+    "file": "src/screens/SeansTamamlandi.tsx",
+    "buttons": 2,
+    "inputs": 0,
+    "links": 0
+  }
+]
