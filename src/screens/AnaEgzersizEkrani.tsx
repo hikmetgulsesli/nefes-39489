@@ -7,11 +7,10 @@
 // 3. Add onClick/onChange handlers to interactive elements
 // 4. Replace placeholder data with props/state
 
-import { useState } from "react";
-
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
 interface AnaEgzersizEkraniProps {}
 
-export function AnaEgzersizEkrani(props: AnaEgzersizEkraniProps) {
+export function AnaEgzersizEkrani(_props: AnaEgzersizEkraniProps) {
   return (
     <>
       {/*  TopNavBar  */}
@@ -147,7 +146,7 @@ export function AnaEgzersizEkrani(props: AnaEgzersizEkraniProps) {
       </div>
       </div>
       </div>
-      <img alt="Zen patterns" className="absolute -bottom-4 -right-4 w-32 h-32 opacity-20 rotate-12" data-alt="abstract peaceful smoke and ethereal light patterns on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrspV2V1kG0WVmkS0bnD_kD36EemcwOngDIlZPwHWE_bWzZe9o_lRWe_nXVj54EWGlxrvtuKMT4Xc1v9YeyDZWTrIFsrcK2Y-OISECj0PTnmIQGXw84PF5U4j-YrCHvA2M7_jySuqprbLFH-n-uHAstOmFgEWxEFxZPpQHSJLKoVubC-y0pFagjyhWc7JqZElCeOfKh5ZO9YVzTJBOSaJAxRwa30d76nyJ0EBo2pvjcuEUtRkVtgm0XyGAIFrJ32x1LT8X2wg1OBU"/ />
+      <img alt="Zen patterns" className="absolute -bottom-4 -right-4 w-32 h-32 opacity-20 rotate-12" data-alt="abstract peaceful smoke and ethereal light patterns on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrspV2V1kG0WVmkS0bnD_kD36EemcwOngDIlZPwHWE_bWzZe9o_lRWe_nXVj54EWGlxrvtuKMT4Xc1v9YeyDZWTrIFsrcK2Y-OISECj0PTnmIQGXw84PF5U4j-YrCHvA2M7_jySuqprbLFH-n-uHAstOmFgEWxEFxZPpQHSJLKoVubC-y0pFagjyhWc7JqZElCeOfKh5ZO9YVzTJBOSaJAxRwa30d76nyJ0EBo2pvjcuEUtRkVtgm0XyGAIFrJ32x1LT8X2wg1OBU"/>
       </div>
       </main>
       {/*  BottomNavBar (Mobile Only)  */}

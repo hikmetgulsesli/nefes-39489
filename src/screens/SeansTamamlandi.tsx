@@ -7,11 +7,10 @@
 // 3. Add onClick/onChange handlers to interactive elements
 // 4. Replace placeholder data with props/state
 
-import { useState } from "react";
-
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
 interface SeansTamamlandiProps {}
 
-export function SeansTamamlandi(props: SeansTamamlandiProps) {
+export function SeansTamamlandi(_props: SeansTamamlandiProps) {
   return (
     <>
       {/*  Top Navigation Anchor (As requested by JSON for top-level ecosystem)  */}
@@ -72,7 +71,7 @@ export function SeansTamamlandi(props: SeansTamamlandiProps) {
       </div>
       {/*  Session Image - Editorial Style  */}
       <div className="mt-24 w-full max-w-4xl overflow-hidden rounded-[2.5rem] relative aspect-[21/9]">
-      <img alt="Meditation focus" className="w-full h-full object-cover opacity-40 mix-blend-lighten" data-alt="Abstract ethereal background with soft purple and blue light leaks and subtle grainy texture representing tranquility and calm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw2g73655d_Lo1wujXjhro49KFdnD8g-CXe_yGastXr0gCFbbcJUR5vzU0tHM7N-JFjrE5Rt6b9KF9ob91HOJgoYN6QiA3-730-ov7VUdmoQSYkm3pGoCESQ9TNuDVgmbV95istDdYNXPZJSJv_VGg9ln2e1fK6_UyNEMgR3c3-k1dLDqumimj04ZuxtYaKmQ0hceVvtRyrDJf-IKPAaeqDox1p4SZQDGijkJioS7TXeRScnsRSV9xBIvwFdp-088qgsWn504-OKw"/ />
+      <img alt="Meditation focus" className="w-full h-full object-cover opacity-40 mix-blend-lighten" data-alt="Abstract ethereal background with soft purple and blue light leaks and subtle grainy texture representing tranquility and calm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw2g73655d_Lo1wujXjhro49KFdnD8g-CXe_yGastXr0gCFbbcJUR5vzU0tHM7N-JFjrE5Rt6b9KF9ob91HOJgoYN6QiA3-730-ov7VUdmoQSYkm3pGoCESQ9TNuDVgmbV95istDdYNXPZJSJv_VGg9ln2e1fK6_UyNEMgR3c3-k1dLDqumimj04ZuxtYaKmQ0hceVvtRyrDJf-IKPAaeqDox1p4SZQDGijkJioS7TXeRScnsRSV9xBIvwFdp-088qgsWn504-OKw"/>
       <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
       <div className="absolute bottom-8 left-12">
       <p className="font-headline text-indigo-200/60 italic text-xl">"Nefes, bedenin ruhla olan sessiz diyaloğudur."</p>

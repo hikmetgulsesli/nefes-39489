@@ -7,11 +7,10 @@
 // 3. Add onClick/onChange handlers to interactive elements
 // 4. Replace placeholder data with props/state
 
-import { useState } from "react";
-
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
 interface AyarlarProps {}
 
-export function Ayarlar(props: AyarlarProps) {
+export function Ayarlar(_props: AyarlarProps) {
   return (
     <>
       {/*  Background Decorative Glows  */}
@@ -51,7 +50,7 @@ export function Ayarlar(props: AyarlarProps) {
       <span className="text-sm text-on-surface-variant">Nefes alma/verme sinyalleri için sesli uyarılar.</span>
       </div>
       <label className="relative inline-flex items-center cursor-pointer">
-      <input checked="" className="sr-only peer" type="checkbox"/ />
+      <input className="sr-only peer" type="checkbox"/>
       <div className="w-14 h-7 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:start-[4px] after:bg-on-surface-variant peer-checked:after:bg-white after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-gradient-to-br peer-checked:from-primary peer-checked:to-primary-container"></div>
       </label>
       </div>
@@ -68,7 +67,7 @@ export function Ayarlar(props: AyarlarProps) {
       <label className="text-sm font-medium text-on-surface-variant px-1">Varsayılan Teknik</label>
       <div className="flex flex-col gap-2">
       <label className="group cursor-pointer">
-      <input checked="" className="hidden peer" name="technique" type="radio"/ />
+      <input className="hidden peer" name="technique" type="radio" defaultChecked/>
       <div className="p-4 rounded-xl bg-surface-container-low border border-transparent peer-checked:border-primary/30 peer-checked:bg-primary/5 transition-all group-hover:bg-surface-container-high">
       <div className="flex items-center justify-between">
       <div>
@@ -82,7 +81,7 @@ export function Ayarlar(props: AyarlarProps) {
       </div>
       </label>
       <label className="group cursor-pointer">
-      <input className="hidden peer" name="technique" type="radio"/ />
+      <input className="hidden peer" name="technique" type="radio"/>
       <div className="p-4 rounded-xl bg-surface-container-low border border-transparent peer-checked:border-primary/30 peer-checked:bg-primary/5 transition-all group-hover:bg-surface-container-high">
       <div className="flex items-center justify-between">
       <div>
@@ -118,13 +117,13 @@ export function Ayarlar(props: AyarlarProps) {
       {/*  Visual Assets  */}
       <div className="grid grid-cols-3 gap-4 h-24">
       <div className="rounded-2xl overflow-hidden opacity-40 hover:opacity-100 transition-opacity">
-      <img className="w-full h-full object-cover" data-alt="Deep blue night sky with soft constellations and ethereal nebula wisps in calm dark atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz2g2QRFsTUhBswem-QOF0mKEB7IeBBubjnJILpekZ3asf0GB6zNpBqVx8WsH8i5xg4RMSxnVV2RjyhSYqSu_nIGt-5RR6WUxeaob56ayrIIJ-4-8HMkYxctpZyXZOwXZ-qTey5e8LC6RkmVqplKuJr8YDE-4jEiqhf9keChu-PMGOvvb-ehoz91_htTQLL20rnRR1UtPy8HoA7ccWug3bzL3TAvmoPukh69i1nzEcoIwfh5JSwInnmwXOtgzLdUP_71plQvASu9A"/ />
+      <img className="w-full h-full object-cover" data-alt="Deep blue night sky with soft constellations and ethereal nebula wisps in calm dark atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz2g2QRFsTUhBswem-QOF0mKEB7IeBBubjnJILpekZ3asf0GB6zNpBqVx8WsH8i5xg4RMSxnVV2RjyhSYqSu_nIGt-5RR6WUxeaob56ayrIIJ-4-8HMkYxctpZyXZOwXZ-qTey5e8LC6RkmVqplKuJr8YDE-4jEiqhf9keChu-PMGOvvb-ehoz91_htTQLL20rnRR1UtPy8HoA7ccWug3bzL3TAvmoPukh69i1nzEcoIwfh5JSwInnmwXOtgzLdUP_71plQvASu9A"/>
       </div>
       <div className="rounded-2xl overflow-hidden opacity-40 hover:opacity-100 transition-opacity">
-      <img className="w-full h-full object-cover" data-alt="Abstract smooth flowing silk texture in deep indigo and lavender tones with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr_a-ttnc39LH9RxD9OwMxzS5xWg0pAUWM5nJ9FOn6rou6VZhCdaojHMV8L4WLM1zsHLJc_5y6qlnA1zNWAn4Z52xJ7RvEy7hL75BkK_Td8u_yPv6Uo34RiSqBE2_4U72hwDANFpuc60cQTCnUKxwTSaf5vQ1ReZIofBOZ3NO6l0X2QZV7OLdNhD_i3LmrBFheWyZ7VfgjdXuOIEDKa871iMyDTUfmYXunuUbw6lSce36jupq6zeV-7Q1w50VdsJb8VuB_QwU8Yfw"/ />
+      <img className="w-full h-full object-cover" data-alt="Abstract smooth flowing silk texture in deep indigo and lavender tones with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr_a-ttnc39LH9RxD9OwMxzS5xWg0pAUWM5nJ9FOn6rou6VZhCdaojHMV8L4WLM1zsHLJc_5y6qlnA1zNWAn4Z52xJ7RvEy7hL75BkK_Td8u_yPv6Uo34RiSqBE2_4U72hwDANFpuc60cQTCnUKxwTSaf5vQ1ReZIofBOZ3NO6l0X2QZV7OLdNhD_i3LmrBFheWyZ7VfgjdXuOIEDKa871iMyDTUfmYXunuUbw6lSce36jupq6zeV-7Q1w50VdsJb8VuB_QwU8Yfw"/>
       </div>
       <div className="rounded-2xl overflow-hidden opacity-40 hover:opacity-100 transition-opacity">
-      <img className="w-full h-full object-cover" data-alt="Blurred silhouette of person meditating in front of calm misty lake at dawn with cool blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlWEH4w1p_D3K60hSKPFAfbDkF10PpOuizDHZj7CKLs4E4QKOO6moROsS5VXF13PZOiWW9EqZt-Ek-hi87Se7eU99zAh9-KAjuWuT6U49-uRqH0NLdt2ownz6P5a6XXSk7DTki8T2ZspROeMk-oU7oNprpSxaXRH1y2Fw_Pf9PftA6sRbUHafue4sxzR213NwPI4mNBfJ88jGn2PVn0W1IG8HJ3FWA0-SliVWD8Y-wyYBmh5ZjilQAc2JJl3JUwDcuRtfDj35YCHw"/ />
+      <img className="w-full h-full object-cover" data-alt="Blurred silhouette of person meditating in front of calm misty lake at dawn with cool blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlWEH4w1p_D3K60hSKPFAfbDkF10PpOuizDHZj7CKLs4E4QKOO6moROsS5VXF13PZOiWW9EqZt-Ek-hi87Se7eU99zAh9-KAjuWuT6U49-uRqH0NLdt2ownz6P5a6XXSk7DTki8T2ZspROeMk-oU7oNprpSxaXRH1y2Fw_Pf9PftA6sRbUHafue4sxzR213NwPI4mNBfJ88jGn2PVn0W1IG8HJ3FWA0-SliVWD8Y-wyYBmh5ZjilQAc2JJl3JUwDcuRtfDj35YCHw"/>
       </div>
       </div>
       {/*  Footer Actions  */}

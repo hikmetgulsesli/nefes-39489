@@ -7,11 +7,10 @@
 // 3. Add onClick/onChange handlers to interactive elements
 // 4. Replace placeholder data with props/state
 
-import { useState } from "react";
-
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
 interface YuklemeEkraniProps {}
 
-export function YuklemeEkrani(props: YuklemeEkraniProps) {
+export function YuklemeEkrani(_props: YuklemeEkraniProps) {
   return (
     <>
       {/*  Ambient Background Texture  */}
@@ -64,7 +63,7 @@ export function YuklemeEkrani(props: YuklemeEkraniProps) {
       </footer>
       {/*  Imagery Prompt Representation (Hidden Metadata)  */}
       <div className="hidden">
-      <img data-alt="Smooth deep indigo and violet organic fluid gradient with subtle grain texture and soft ethereal glowing particles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV7CiXE7moKRH8gtDSL3uzMcDSpvowDHG93lwnZHxM38KI1TSTjDLFeBR1qcIDVZ3FJu9OegDFnC25tuQJ2ColTY8CDwh96TRBTvZ4HhxV8VLHgkRNWGCijCpUwmh47npGeKRwQSUAyr5tRfGUr69rq29o15QBUQE_vjkQzukgiU8JlrCkO7CovehsfkcP9h64Ojt6ORBuBX1ky9rdm6dFCHddVzCLP2kBrDqOklDOSj8JmdKm7La3ZFUMR5iXF9zyQostRdvH-NU"/ />
+      <img data-alt="Smooth deep indigo and violet organic fluid gradient with subtle grain texture and soft ethereal glowing particles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV7CiXE7moKRH8gtDSL3uzMcDSpvowDHG93lwnZHxM38KI1TSTjDLFeBR1qcIDVZ3FJu9OegDFnC25tuQJ2ColTY8CDwh96TRBTvZ4HhxV8VLHgkRNWGCijCpUwmh47npGeKRwQSUAyr5tRfGUr69rq29o15QBUQE_vjkQzukgiU8JlrCkO7CovehsfkcP9h64Ojt6ORBuBX1ky9rdm6dFCHddVzCLP2kBrDqOklDOSj8JmdKm7La3ZFUMR5iXF9zyQostRdvH-NU"/>
       </div>
     </>
   );
